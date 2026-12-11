@@ -693,7 +693,7 @@ private fun DetailPage(
     }
     var play by remember(glyph) { mutableStateOf(false) }
     val stat = progress.stat("${script.id}|$glyph")
-    Column(modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+    Column(modifier.swipePrevNext(onStep = onStep).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(verticalAlignment = Alignment.CenterVertically) {
             TextButton(onClick = onBack) { Text("‹") }
             Text(cell?.r ?: glyph, style = MaterialTheme.typography.titleLarge)
