@@ -21,6 +21,7 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.darkColorScheme
@@ -179,6 +180,9 @@ fun KanaApp(
         else -> lightColorScheme(primary = accent)
     }
     MaterialTheme(colorScheme = colors) {
+        // Paint the theme background and text colour. Without this the window's own
+        // background (the dark Theme.Material grey on Android) showed through in light mode.
+        Surface(Modifier.fillMaxSize(), color = colors.background, contentColor = colors.onBackground) {
         Box(Modifier.fillMaxSize()) {
         BoxWithConstraints(
             Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing).padding(16.dp),
@@ -456,6 +460,7 @@ fun KanaApp(
                     suiteNotice = ""
                 },
             )
+        }
         }
         }
     }
