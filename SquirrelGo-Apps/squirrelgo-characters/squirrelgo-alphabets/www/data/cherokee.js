@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/cherokee.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/cherokee.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // The Cherokee syllabary for SquirrelGo Alphabets. eSpeak NG has no voice that
 // reads the syllabary, so sounds are recorded from the IPA. Hints, groupings
 // and articles are original.

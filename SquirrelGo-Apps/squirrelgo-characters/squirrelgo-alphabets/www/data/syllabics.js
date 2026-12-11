@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/syllabics.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/syllabics.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // Canadian Aboriginal syllabics as used for Inuktitut (Nunavut) in SquirrelGo
 // Alphabets. eSpeak NG has no Inuktitut voice, so sounds are recorded from the
 // IPA. Hints, groupings and articles are original.

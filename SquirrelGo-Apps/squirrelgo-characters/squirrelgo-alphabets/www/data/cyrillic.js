@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/cyrillic.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/cyrillic.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // Cyrillic (as used for Russian) for SquirrelGo Alphabets. Hints, groupings and
 // articles are original.
 // Each character is [char, roman, hint, example, exampleRoman, meaning, speak, ipa, exampleLang, exampleIpa], cut after the last field it gives.

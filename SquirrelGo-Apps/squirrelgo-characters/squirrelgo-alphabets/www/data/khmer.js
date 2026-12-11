@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/khmer.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/khmer.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // The Khmer alphabet for SquirrelGo Alphabets. A consonant's romanization is
 // its name: ka for the first series (built-in vowel aa), ko for the second
 // (built-in vowel oo). Example romanizations are a simplified UNGEGN style.

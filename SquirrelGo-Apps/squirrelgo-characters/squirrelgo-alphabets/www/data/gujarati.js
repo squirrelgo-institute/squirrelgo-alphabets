@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/gujarati.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/gujarati.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // Gujarati for SquirrelGo Alphabets. Romanization is a simplified IAST. Hints,
 // groupings and articles are original.
 // Each character is [char, roman, hint, example, exampleRoman, meaning, speak, ipa, exampleLang, exampleIpa], cut after the last field it gives.

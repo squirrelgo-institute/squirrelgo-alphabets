@@ -57,7 +57,7 @@ The stroke files are generated from squirrel-lang-data (`data/strokes/<script>.j
 
 ## Install the APK
 
-The release file is [`SquirrelGoAlphabets.apk`](https://github.com/squirelworks/LanguageStudentDesk/releases/latest/download/SquirrelGoAlphabets.apk), the native app, package `com.squirelworks.squirrelgoalphabets`, signed with the committed debug key. The WebView shell is archived at `archive/webview/alphabets/` and is not built. A test APK can be built by hand with the `SquirrelGo test APK` workflow, choosing `alphabets-native`.
+The release file is [`SquirrelGoAlphabets.apk`](https://github.com/squirrelgo-institute/squirrelgo-alphabets/releases/latest/download/SquirrelGoAlphabets.apk), the native app, package `com.squirelworks.squirrelgoalphabets`, signed with the committed debug key. The WebView shell is archived at `archive/webview/alphabets/` and is not built. A test APK can be built by hand with the `SquirrelGo test APK` workflow, choosing `alphabets-native`.
 
 - Package id: `com.squirelworks.squirrelgoalphabets`
 - Min Android: 7.0 (API 24)

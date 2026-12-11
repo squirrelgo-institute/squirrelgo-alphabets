@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/mongolian.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/mongolian.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // The traditional Mongolian script (Uyghur-Mongolian, as used in Inner
 // Mongolia) for SquirrelGo Alphabets. The script is written in vertical
 // columns; the app shows it upright. Example IPA is the modern spoken form,

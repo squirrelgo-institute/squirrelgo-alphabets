@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/burmese.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/burmese.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // The Burmese (Myanmar) script for SquirrelGo Alphabets. Romanization is a
 // simplified common style (hs for the breathy s, ht and hp for aspirates, th
 // for θ). Each consonant's hint gives its traditional name. eSpeak NG reads
