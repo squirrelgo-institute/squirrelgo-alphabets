@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/hebrew.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/hebrew.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // The Hebrew alphabet (Modern Israeli Hebrew values) for SquirrelGo Alphabets.
 // Examples are written with vowel points, as in books for learners. The example
 // IPA is what the recordings are made from, since eSpeak NG spells pointed

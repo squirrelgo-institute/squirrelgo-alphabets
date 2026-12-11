@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/hangul.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/hangul.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // Hangul (Korean) for SquirrelGo Alphabets. Romanization follows the Revised
 // Romanization of Korean. Hints and articles are original.
 // Each character is [char, roman, hint, example, exampleRoman, meaning, speak, ipa, exampleLang, exampleIpa], cut after the last field it gives.

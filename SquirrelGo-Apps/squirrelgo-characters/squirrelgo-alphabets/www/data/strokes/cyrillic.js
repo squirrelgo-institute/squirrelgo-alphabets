@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 strokes/cyrillic.jsonl by: python3 data/tools/gen_strokes.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 strokes/cyrillic.jsonl by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // Stroke order for Cyrillic, drafted by SquirrelGo-Apps/tools/strokegen from
 // Noto Sans (SIL Open Font License) and checked by hand. Paths sit in a 100 x
 // 100 box; see www/js/strokes.js.

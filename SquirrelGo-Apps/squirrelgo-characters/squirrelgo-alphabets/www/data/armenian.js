@@ -1,4 +1,4 @@
-// Generated from squirrel-lang-data f630198 alphabets/armenian.json by: python3 data/tools/gen_alphabets.py --apps SquirrelGo-Apps
+// Generated from squirrel-lang-data a1be656 alphabets/armenian.json by: python3 SquirrelGo-Apps/shared/tools/gen-app-data.py
 // The Armenian alphabet (Eastern Armenian values) for SquirrelGo Alphabets.
 // Hints, groupings and articles are original. An apostrophe in the romanization
 // marks an aspirated consonant (t' = t with a puff of air).
